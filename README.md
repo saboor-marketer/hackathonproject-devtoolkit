@@ -284,6 +284,11 @@ There is no committed test-runner script; use `npx tsc --noEmit` for static chec
 Modern evergreen browsers (latest Chrome, Edge, Firefox, and Safari). The app requires JavaScript and works best in a secure context (`https://` or `localhost`) for the full Clipboard and Web Crypto feature set; fallbacks are provided where possible.
 
 ---
+## 🙋‍♂️Author
+
+***Abdul Saboor***
+
+---
 
 ## 📄 License
 

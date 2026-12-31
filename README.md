@@ -98,24 +98,6 @@ npm install
 npm run dev
 ```
 
-### Available scripts
-
-| Command | Description |
-| --- | --- |
-| `npm run dev` | Start the development server with HMR at `http://localhost:5173`. |
-| `npm run build` | Type-strip and bundle with Vite; emits a self-contained **`dist/index.html`**. |
-| `npm run preview` | Serve the production build locally at `http://localhost:4173`. |
-| `npx tsc --noEmit` | Run the strict TypeScript type-checker (the Vite build itself uses esbuild). |
-
-### Production build
-
-```bash
-npm run build
-npm run preview   # optional: verify the production bundle
-```
-
-The build output is a single `dist/index.html` (~148 KB gzipped) with all JS and CSS inlined — deploy that one file to any static host, or serve the `dist/` folder.
-
 ---
 
 ## 🗂️ Project Structure

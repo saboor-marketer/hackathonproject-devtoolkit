@@ -294,4 +294,4 @@ Modern evergreen browsers (latest Chrome, Edge, Firefox, and Safari). The app re
 
 This repository contains the **DevToolkit** initial build. It is provided as-is for the DevToolkit project; add a `LICENSE` file if you intend to distribute it under a specific open-source license.
 
-Built with ❤️ for developers using **React · TypeScript · Vite · Tailwind CSS · React Router · lucide-react · qrcode**.
+Built by Abdul Saboor with ❤️ for developers using **React · TypeScript · Vite · Tailwind CSS · React Router · lucide-react · qrcode**.
